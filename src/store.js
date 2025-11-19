@@ -1,3 +1,4 @@
+// paste App
 import { configureStore } from '@reduxjs/toolkit'
 import pasteReducer from './redux/pasteSlice'
 
