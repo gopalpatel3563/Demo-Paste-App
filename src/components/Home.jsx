@@ -1,9 +1,10 @@
+//paste app
 import React, { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom';
 import { useDispatch, useSelector } from "react-redux";
 import { addToPastes, updateToPastes } from '../redux/pasteSlice';
 
-const Home = () => {
+const Home = () => { 
     const [title, setTitle]= useState("");
     const [value, setValue]= useState("");
     const [searchParams, setSearchParams]= useSearchParams();
